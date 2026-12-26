@@ -1,0 +1,26 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Entornos virtuales
+venv/
+.venv/
+
+# Variables privadas
+.env
+.env.*
+
+# Bases de datos locales
+*.db
+*.sqlite
+*.sqlite3
+
+# Caché y pruebas
+.pytest_cache/
+.mypy_cache/
+.coverage
+
+# Configuración local de VS Code
+.vscode/
